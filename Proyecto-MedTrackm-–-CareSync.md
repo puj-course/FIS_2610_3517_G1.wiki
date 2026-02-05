@@ -6,8 +6,8 @@
 
 ## Descripción general del proyecto  
 
-MedTrack es una **solución de software enfocada en el control y seguimiento de la ingesta de medicamentos**, diseñada especialmente para **cuidadores sin experiencia y estudiantes en formación**.  
-Permite gestionar de forma organizada toda la información relevante sobre medicación, asegurando **adherencia al tratamiento**, reduciendo errores y proporcionando **datos útiles para cuidadores y profesionales de la salud**.  
+MedTrack es una **solución de software enfocada en el control y seguimiento de la ingesta de medicamentos**, diseñada especialmente para cuidadores sin experiencia y estudiantes en formación.  
+Permite gestionar de forma organizada toda la información relevante sobre medicación, asegurando adherencia al tratamiento, reduciendo errores y proporcionando datos útiles para cuidadores.  
 
 **Qué hace diferente a MedTrack:**  
 - Integra **educación práctica**, mostrando cómo y cuándo administrar cada medicamento.  
