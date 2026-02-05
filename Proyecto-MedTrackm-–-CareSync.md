@@ -1,12 +1,15 @@
-# CareSync
+# CareSync 💊
 
-## Proyecto: MedTrack
----
+## Proyecto: MedTrack 📲👴🏻⚕️
+
 ### Descripción general del proyecto
 MedTrack es una solución de software orientada al control y seguimiento de a ingesta de medicamentos, permitiendo una gestión organizada de información relevante para cuidadores y profesionales de la salud.
 
-### Integrantes del equipo
 
+___
+
+
+### Integrantes del equipo
 **Natalia Quiñonez Zaia**  
 Rol: Gestión del proyecto (lider)
 Responsabilidades: Coordinación del equipo, planificación del proyecto y seguimiento de avances.
