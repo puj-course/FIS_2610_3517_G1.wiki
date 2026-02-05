@@ -1,35 +1,93 @@
-# CareSync 💊
+# CareSync 💊  
 
-## Proyecto: MedTrack 📲👴🏻⚕️
+**Proyecto:** MedTrack 📲👴🏻⚕️  
 
-### Descripción general del proyecto
-MedTrack es una solución de software orientada al control y seguimiento de a ingesta de medicamentos, permitiendo una gestión organizada de información relevante para cuidadores y profesionales de la salud.
+---
 
+## Descripción general del proyecto  
 
-___
+MedTrack es una **solución de software enfocada en el control y seguimiento de la ingesta de medicamentos**, diseñada especialmente para **cuidadores sin experiencia y estudiantes en formación**.  
+Permite gestionar de forma organizada toda la información relevante sobre medicación, asegurando **adherencia al tratamiento**, reduciendo errores y proporcionando **datos útiles para cuidadores y profesionales de la salud**.  
 
+**Qué hace diferente a MedTrack:**  
+- Integra **educación práctica**, mostrando cómo y cuándo administrar cada medicamento.  
+- Registra cada toma y calcula indicadores simples de adherencia para detectar **posibles errores o patrones de riesgo**.  
+- Centraliza la información para **cuidadores y profesionales**, permitiendo tomar decisiones seguras basadas en datos reales.  
+- Envía **alertas inteligentes** si hay dosis olvidadas o patrones de incumplimiento, ayudando a prevenir errores graves.  
 
-### Integrantes del equipo
+---
+
+## Integrantes del equipo y roles  
+
 **Natalia Quiñonez Zaia**  
-Rol: Gestión del proyecto (lider)
-Responsabilidades: Coordinación del equipo, planificación del proyecto y seguimiento de avances.
+- **Rol:** Gestión del proyecto (Líder)  
+- **Responsabilidades generales:** Supervisar el proyecto, coordinar al equipo, planificar entregables y asegurar que los objetivos del curso se cumplan.  
+- **Tareas específicas:**  
+  - Definir hitos y cronogramas de trabajo.  
+  - Asignar tareas según las habilidades de cada integrante.  
+  - Revisar avances y actualizar documentación en la Wiki.  
+  - Facilitar reuniones y mantener comunicación con el docente o stakeholders.  
+  - Tomar decisiones estratégicas sobre funcionalidades y prioridades del proyecto.  
 
 **Vanesa Ramos**  
-Rol: Gestión de configuración 
-Responsabilidades: Organización del repositorio, control de versiones y gestión de cambios.
+- **Rol:** Configuración  
+- **Responsabilidades generales:** Gestionar la estructura y el control de versiones del proyecto, asegurando que todo el equipo trabaje de forma ordenada.  
+- **Tareas específicas:**  
+  - Organizar la estructura del repositorio y crear ramas según funcionalidades.  
+  - Configurar GitHub y garantizar que las ramas se integren correctamente.  
+  - Documentar cambios y mantener la Wiki actualizada.  
+  - Ayudar al equipo con instrucciones de uso del repositorio y solución de conflictos de Git.  
+  - Mantener consistencia en nombres de archivos, carpetas y versiones.  
 
 **Andrés Felipe Díaz**  
-Rol: Aseguramiento de calidad
-Responsabilidades: Verificación de requisitos, ejecución de pruebas y validación del funcionamiento del sistema.
+- **Rol:** Aseguramiento de calidad  
+- **Responsabilidades generales:** Garantizar que MedTrack cumpla con los requerimientos funcionales y no funcionales, y que sea confiable y usable.  
+- **Tareas específicas:**  
+  - Definir criterios de pruebas para cada funcionalidad.  
+  - Ejecutar pruebas unitarias, de integración y de interfaz.  
+  - Revisar que las alertas y el registro de medicación funcionen correctamente.  
+  - Documentar errores, sugerir mejoras y validar correcciones.  
+  - Asegurar que la experiencia del usuario sea clara, especialmente para cuidadores novatos.  
 
 **Sofía Sierra**  
-Rol: Gestión de tiempos y seguimiento
-Responsabilidades: Control del cronograma, seguimiento de tareas y apoyo en la organización del trabajo en equipo.
+- **Rol:** Gestión de tiempos y seguimiento  
+- **Responsabilidades generales:** Controlar que el proyecto avance según cronograma y que el equipo cumpla los plazos establecidos.  
+- **Tareas específicas:**  
+  - Monitorear el progreso diario y semanal del equipo.  
+  - Crear reportes de avance y alertar sobre retrasos.  
+  - Coordinar reuniones y check-ins de seguimiento.  
+  - Apoyar en la organización de entregables y documentación de presentación.  
+  - Garantizar la coherencia entre tareas individuales y objetivos generales del proyecto.  
 
 **Karol Torres**  
-Rol: Arquitectura de software
-Responsabilidades: Definición de la estructura del sistema y diseño de la solución a alto nivel.
+- **Rol:** Arquitectura de software  
+- **Responsabilidades generales:** Diseñar la estructura general de MedTrack y garantizar que el desarrollo siga una arquitectura coherente.  
+- **Tareas específicas:**  
+  - Definir módulos, componentes y flujo de datos de la aplicación.  
+  - Elaborar diagramas de arquitectura y diagramas de flujo de información.  
+  - Revisar la implementación del código para asegurar que siga el diseño definido.  
+  - Coordinar con el equipo de desarrollo para resolver dudas técnicas.  
+  - Proponer mejoras de diseño que faciliten escalabilidad y mantenimiento del software.  
 
 **Valentina Cano**  
-Rol: Desarrollo de Software
-Responsabilidades: Implementación de las funcionalidades del sistema y apoyo técnico al equipo.
+- **Rol:** Desarrollo de software  
+- **Responsabilidades generales:** Implementar funcionalidades del sistema y apoyar técnicamente al equipo en el desarrollo y pruebas.  
+- **Tareas específicas:**  
+  - Programar funcionalidades como registro de tomas, alertas y paneles de adherencia.  
+  - Integrar módulos de software según la arquitectura definida.  
+  - Colaborar con QA para corregir errores detectados.  
+  - Documentar el código y generar ejemplos de uso para el equipo y futuros usuarios.  
+  - Apoyar en la creación de scripts para automatización de pruebas y despliegue.  
+
+---
+
+## Extras opcionales (startup)  
+
+**Misión de la startup (CareSync):**  
+Empoderar a cuidadores sin experiencia y estudiantes en formación para gestionar medicamentos de forma segura y confiable.  
+
+**Visión de la startup:**  
+Transformar la manera en que los cuidados de pacientes son gestionados, reduciendo errores y mejorando la adherencia.  
+
+**Tagline / frase corta:**  
+“Conectando cuidadores, pacientes y decisiones médicas.”
