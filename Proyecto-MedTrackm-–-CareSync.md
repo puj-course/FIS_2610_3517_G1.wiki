@@ -1,6 +1,9 @@
 # CareSync
 
 ## Proyecto: MedTrack
+---
+### Descripción general del proyecto
+MedTrack es una solución de software orientada al control y seguimiento de a ingesta de medicamentos, permitiendo una gestión organizada de información relevante para cuidadores y profesionales de la salud.
 
 ### Integrantes del equipo
 
@@ -27,8 +30,3 @@ Responsabilidades: Definición de la estructura del sistema y diseño de la solu
 **Valentina Cano**  
 Rol: Desarrollo de Software
 Responsabilidades: Implementación de las funcionalidades del sistema y apoyo técnico al equipo.
-
----
-
-### Descripción general del proyecto
-MedTrack es una solución de software orientada al control y seguimiento de a ingesta de medicamentos, permitiendo una gestión organizada de información relevante para cuidadores y profesionales de la salud.
