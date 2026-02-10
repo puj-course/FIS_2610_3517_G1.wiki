@@ -85,7 +85,8 @@ Somos la solución que convierte a cualquier cuidador sin formación médica en 
   - Apoyar en la creación de scripts para automatización de pruebas y despliegue.  
 
 ------------------
-Gestión de Requerimientos
+## Gestión de Requerimientos
+
 -> Requerimientos funcionales
 
 -> Requerimientos no funcionales
