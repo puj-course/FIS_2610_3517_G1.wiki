@@ -5,9 +5,12 @@
 ---
 
 ## Descripción general del proyecto  
+Medtrack es una solución de software enfocada a ayudar a las personas a llevar un mejor control de los medicamentos, especialmente pensada para cuidadores sin experiencia, familiares y pacientes con tratamientos médicos. 
+La app le recuerda a las personas cuándo y cómo dar cada medicamento, explicándolo de forma clara y práctica para evitar errores. De esta manera, los cuidadores saben exactamente qué medicamento dar, en qué dosis y a qué hora y así evitan errores. 
+MedTrack también guarda un registro de todas las tomas, lo que ayuda a detectar si un tratamiento no está funcionando por olvidos, errores, etc. Esta información puede ser muy útil tanto para el paciente como para los profesionales de salud. 
+Además, la aplicación envía alertas inteligentes y mantiene toda la información del tratamiento en un solo lugar, haciendo el cuidado diario más fácil, seguro y organizado. 
 
-MedTrack es una **solución de software enfocada en el control y seguimiento de la ingesta de medicamentos**, diseñada especialmente para cuidadores sin experiencia y estudiantes en formación.  
-Permite gestionar de forma organizada toda la información relevante sobre medicación, asegurando adherencia al tratamiento, reduciendo errores y proporcionando datos útiles para cuidadores.  
+Buscamos mejorar el cuidado de los pacientes usando tecnología, ayudando a reducir errores en la medición y dando más tranquilidad a quienes cuidan y a quienes reciben ek tratamiento. 
 
 **Qué hace diferente a MedTrack:**  
 - Integra **educación práctica**, mostrando cómo y cuándo administrar cada medicamento.  
