@@ -15,6 +15,8 @@ Permite gestionar de forma organizada toda la información relevante sobre medic
 - Centraliza la información para **cuidadores y profesionales**, permitiendo tomar decisiones seguras basadas en datos reales.  
 - Envía **alertas inteligentes** si hay dosis olvidadas o patrones de incumplimiento, ayudando a prevenir errores graves.  
 
+Somos la solución que convierte a cualquier cuidador sin formación médica en un cuidador seguro y organizado, centralizando la información de medicación, guiando paso a paso el tratamiento y brindando asistencia inteligente en tiempo real, reduciendo errores, estrés y riesgos para el paciente. Existen otras aplicaciones como myTherapy, sin embargo, estas solo se enfocan en el recordamiento de medicamentos. Nosotros decidimos llevar esto a otro nivel y agregar otras funciones. 
+
 ---
 
 ## Integrantes del equipo y roles  
