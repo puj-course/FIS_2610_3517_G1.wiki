@@ -83,3 +83,9 @@ Somos la solución que convierte a cualquier cuidador sin formación médica en 
   - Colaborar con QA para corregir errores detectados.  
   - Documentar el código y generar ejemplos de uso para el equipo y futuros usuarios.  
   - Apoyar en la creación de scripts para automatización de pruebas y despliegue.  
+
+------------------
+Gestión de Requerimientos
+-> Requerimientos funcionales
+
+-> Requerimientos no funcionales
