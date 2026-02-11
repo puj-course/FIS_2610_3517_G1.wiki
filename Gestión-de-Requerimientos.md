@@ -24,5 +24,12 @@ Actualmente, estos están en proceso de definición y validación. En esta etapa
 |REQ-014| El sistema debe mostrar el historial médico a usuarios autorizados | Permite seguimiento clínico preciso | Se puede implementar teniendo una consulta protegida de la base de datos | Funcional | Media | Front |
 |REQ-015| El sistema debe generar reportes médicos | Facilita análisis para profesionales de salud o cuidadores | Se puede implementar generando reportes visuales o exportables | Funcional | Baja | Despliegue y Documentación|
 |REQ-016| El sistema debe enviar recordatorios en tiempo real | Mejora la precisión del tratamiento y la toma de medicamentos | Se puede implementar mediante notificaciones automatizadas | No Funcional (Rendimiento) | Alta | Despliegue y Documentación |
+|REQ-017| El sistema debe ser usable por personas sin conocimiento médico| Es nuestro público objetivo principal | Se puede implementar mediante pruebas de usabilidad y usar diseño centrado en usuario | No Funcional (Usabilidad)| Alta | Diseño|
+|REQ-018| El sistema debe tener una interfaz simple e intuitiva | Reduce errores en el uso | Se puede implementar mediante principios de UX | No Funcional (Usabilidad)| Alta | Diseño|
+|REQ-019| El sistema debe estar disponible en todo momento | Evita fallas en tratamientos por caídas del sistema | Se puede implementar alojando en servidores con respaldo | No Funcional (Disponibilidad) | Alta | Diseño, Despliegue y Documentación|
+|REQ-020| El sistema debe soportar múltiples usuarios simultáneamente | Permite el crecimiento del sistema | Se puede implementar usando arquitectura escalable | No Funcional (Escalabilidad) | Media | Despliegue y Documentación |
+|REQ-021| El sistema debe mostrar instrucciones educativas sobre cómo administrar cada medicamento y el tratamiento | Ayuda a cuidadores sin formación médica a reducir errores y hacer un buen cuidado del paciente | Se puede implementar asociando contenido educativo necesario | Funcional | Alta | Front |
+|REQ-022| El sistema debe llevar un registro histórico detallado de las tomas | Permite llevar registro y poder trazar todo el tratamiento con precisión | Se puede implementar almacenando la información necesaria de cada toma | Funcional |Media | Diseño |
+|REQ-023| El sistema debe proteger los datos | Proteger la información médica sensible | Se puede implementar mediante cifrado de contraseñas y datos importantes | No Funcional (Seguridad) | Alta | Diseño, Pruebas |
 
 
