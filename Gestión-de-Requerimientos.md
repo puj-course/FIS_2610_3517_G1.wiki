@@ -18,4 +18,11 @@ Actualmente, estos están en proceso de definición y validación. En esta etapa
 | REQ-008 | El sistema debe permitir programar horarios de toma de medicamentos | Permite crear recordatorios automáticos | Se puede implementar almacenando horarios y usando sistema de notificaciones | Funcional | Alta | Front |
 | REQ-009 | El sistema debe enviar recordatorios de toma de medicamentos | Reduce los olvidos y posibles errores | Se puede implementar con notificaciones programadas | Funcional | Alta | Front |
 | REQ-010 | El sistema debe registrar si la dosis fue tomada o no | Permite controlar adherencia a los medicamentos y tratamiento | Se puede implementar mediante un botón de confirmación que registre fecha y hora | Funcional | Media | Front, Pruebas |
+|REQ-011| El sistema debe generar alertas en caso de mezclas peligrosas de medicamentos | Reduce riesgos médicos | Se puede implementar mediante la validación de medicamentos registrados | Funcional | Media | Diseño, Pruebas|
+|REQ-012| El sistema debe generar alertas en caso de dosis duplicadas | Evita sobredosis posibles | Se puede implementar validando horarios y dosis antes de guardar registros | Funcional | Alta | Diseño, Pruebas|
+|REQ-013| El sistema debe generar alertas sobre dosis olvidadas | Mejora adherencia a medicamentos y tratamiento | Se puede implementar comparando el horario que se programo vs el registro de confirmación | Funcional | Alta | Diseño, Pruebas|
+|REQ-014| El sistema debe mostrar el historial médico a usuarios autorizados | Permite seguimiento clínico preciso | Se puede implementar teniendo una consulta protegida de la base de datos | Funcional | Media | Front |
+|REQ-015| El sistema debe generar reportes médicos | Facilita análisis para profesionales de salud o cuidadores | Se puede implementar generando reportes visuales o exportables | Funcional | Baja | Despliegue y Documentación|
+|REQ-016| El sistema debe enviar recordatorios en tiempo real | Mejora la precisión del tratamiento y la toma de medicamentos | Se puede implementar mediante notificaciones automatizadas | No Funcional (Rendimiento) | Alta | Despliegue y Documentación |
+
 
