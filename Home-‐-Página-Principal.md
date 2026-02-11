@@ -11,7 +11,3 @@ Esta Wiki documenta la visión del sistema, su diseño, arquitectura, gestión �
 - [[Visión General del Proyecto]]
 - [[Gestión de Requerimientos]]
 - [[Arquitectura y Diseño]]
-- [[Componentes y Tecnologías]]
-- [[Diagramas del Sistema]]
-- [[DevOps y Automatización]]
-- [[Métricas de Calidad]]
