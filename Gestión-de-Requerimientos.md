@@ -31,8 +31,9 @@ Actualmente, estos están en proceso de definición y validación. En esta etapa
 |REQ-021| El sistema debe mostrar instrucciones educativas sobre cómo administrar cada medicamento y el tratamiento | Ayuda a cuidadores sin formación médica a reducir errores y hacer un buen cuidado del paciente | Se puede implementar asociando contenido educativo necesario | Funcional | Alta | Front |
 |REQ-022| El sistema debe llevar un registro histórico detallado de las tomas | Permite llevar registro y poder trazar todo el tratamiento con precisión | Se puede implementar almacenando la información necesaria de cada toma | Funcional |Media | Diseño |
 |REQ-023| El sistema debe proteger los datos | Proteger la información médica sensible | Se puede implementar mediante cifrado de contraseñas y datos importantes | No Funcional (Seguridad) | Alta | Diseño, Pruebas |
-|REQ-024| El sistema debe permitir a los usuarios inscribirse a los cursos de salud | Brindar acceso a conocimiento específico relacionado a temas de salud | Se puede implementar mediante formulario con datos de cuenta de usuario |  Funcional  | Media | Front |
-|REQ-025| El sistema debe permitir a los usuarios inscribirse a los conversatorios de salud | Brindar acceso a desarrollo de habilidades relacionadas a la labor de cuidador sin experiencia | Se puede implementar mediante formulario con datos de cuenta de usuario |  Funcional  | Media | Front |
+|REQ-024| El sistema debe permitir a los usuarios inscribirse a los cursos de salud | Brindar acceso a conocimiento específico relacionado a temas de salud | Se puede implementar mediante formulario con datos de cuenta de usuario |  Funcional  | Alta | Front |
+|REQ-025| El sistema debe permitir a los usuarios inscribirse a los conversatorios de salud | Brindar acceso a desarrollo de habilidades relacionadas a la labor de cuidador sin experiencia | Se puede implementar mediante formulario con datos de cuenta de usuario |  Funcional  | Alta | Front |
+|REQ-026| El sistema debe permitir a los usuarios inscribirse a los programas de salud mental | Brindar acceso a herramientas relacionadas al desarrollo en la salud mental propia | Se puede implementar mediante formulario con datos de cuenta de usuario |  Funcional  | Alta | Front |
 
 
 
