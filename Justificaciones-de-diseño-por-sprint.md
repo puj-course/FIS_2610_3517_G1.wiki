@@ -67,3 +67,134 @@ La implementación de la funcionalidad de inicio de sesión durante el Sprint 2 
 La división de la historia de usuario en sub-issues permitió abordar diferentes aspectos del sistema de autenticación de forma organizada, incluyendo el diseño de la base de datos, la seguridad de las credenciales, la interfaz de usuario, el manejo de sesiones y las pruebas iniciales de funcionamiento.
 
 Este enfoque permitió desarrollar una funcionalidad de autenticación básica pero segura, que servirá como base para futuras mejoras del sistema MedTrack, tales como el control de permisos por rol, la gestión avanzada de sesiones y la integración con otras funcionalidades del sistema.
+## Sprint 3
+Durante el Sprint 3 del proyecto MedTrack, el equipo tenía como objetivo avanzar en la implementación de las funcionalidades relacionadas con la gestión de pacientes, las cuales incluyen el diseño del modelo de datos, la creación de endpoints para el registro de pacientes, el desarrollo del formulario de registro, la visualización de pacientes registrados, la validación de los datos ingresados y la implementación de pruebas para garantizar el correcto funcionamiento del sistema.
+
+Las historias de usuario planificadas para este sprint fueron las siguientes:
+
+HU-02: Diseñar el modelo de datos de pacientes para almacenar correctamente la información en la base de datos.
+
+HU-03: Implementar un endpoint para registrar pacientes en la base de datos.
+
+HU-04: Visualizar la lista de pacientes registrados para consultar su información.
+
+HU-05: Crear un formulario para registrar pacientes dentro del sistema.
+
+HU-06: Implementar validaciones de los datos ingresados durante el registro.
+
+HU-07: Realizar pruebas del registro de pacientes para asegurar el correcto funcionamiento del sistema.
+
+Estas historias de usuario fueron priorizadas debido a que representan la funcionalidad central del sistema MedTrack, ya que permiten gestionar la información de los pacientes que serán monitoreados por los cuidadores.
+
+Sin embargo, durante el desarrollo del sprint se identificaron limitaciones de tiempo y carga de trabajo, lo que dificultó completar todas las tareas necesarias para finalizar cada una de las historias de usuario dentro del periodo establecido. Aunque se avanzó en el diseño y desarrollo de varios componentes del sistema, no fue posible finalizar completamente ninguna de las historias de usuario planificadas para este sprint.
+
+Debido a esta situación, el equipo decidió extender el alcance de trabajo hacia el Sprint 4, trasladando las historias de usuario incompletas para continuar su desarrollo y finalización en el siguiente ciclo de trabajo. Esta decisión fue tomada con el objetivo de mantener la calidad del desarrollo y evitar implementaciones incompletas o apresuradas que pudieran afectar el funcionamiento del sistema.
+
+La extensión del trabajo al Sprint 4 permitió al equipo reorganizar las tareas pendientes, priorizar nuevamente las funcionalidades críticas del sistema y asegurar que las historias de usuario puedan completarse correctamente, incluyendo su implementación, validación y pruebas.
+
+En conclusión, aunque el Sprint 3 no logró completar las historias de usuario inicialmente planificadas, permitió establecer las bases necesarias para el desarrollo de las funcionalidades relacionadas con la gestión de pacientes. Estas bases facilitaron la continuidad del trabajo en el Sprint 4, donde se retomaron las tareas pendientes con el objetivo de completar la funcionalidad de registro, validación, visualización y pruebas de pacientes dentro del sistema MedTrack.
+
+## Sprint 4
+Implementación del módulo de registro y gestión de pacientes
+
+Durante el Sprint 4 del proyecto MedTrack, el equipo se enfocó en completar las historias de usuario relacionadas con el registro y gestión de pacientes, las cuales habían sido planificadas inicialmente en el Sprint 3 pero no pudieron completarse dentro del tiempo establecido. Como resultado, estas historias fueron trasladadas al Sprint 4 con el objetivo de finalizar su implementación e integración dentro del sistema.
+
+Las historias de usuario trabajadas durante este sprint fueron:
+
+HU-02: Diseñar el modelo de datos de paciente.
+
+HU-03: Implementar un endpoint para registrar pacientes en la base de datos.
+
+HU-04: Visualizar la lista de pacientes registrados.
+
+HU-05: Crear un formulario para registrar pacientes.
+
+HU-06: Validar los datos ingresados al registrar un paciente.
+
+HU-07: Realizar pruebas del registro de pacientes.
+
+Estas historias conforman el flujo completo necesario para que un cuidador pueda registrar pacientes en el sistema y gestionar su información de manera estructurada.
+
+Enfoque de diseño del sprint
+
+El diseño de las funcionalidades implementadas en este sprint siguió una arquitectura modular, separando las responsabilidades entre el backend, el frontend y el módulo de pruebas, con el fin de facilitar la mantenibilidad del sistema y permitir futuras extensiones.
+
+Modelo de datos de pacientes (HU-02)
+
+Se diseñó una estructura de base de datos capaz de almacenar la información esencial de cada paciente. Este modelo incluye campos como nombres, apellidos, fecha de nacimiento, género, tipo de documento, número de documento, teléfono de contacto, EPS o aseguradora, diagnóstico principal y observaciones adicionales.
+
+Se decidió establecer una restricción de unicidad entre el tipo de documento y el número de documento, con el objetivo de evitar registros duplicados dentro del sistema y garantizar la integridad de los datos almacenados.
+
+Endpoint para registrar pacientes (HU-03)
+
+A partir del modelo de datos definido, se implementó un endpoint en el backend utilizando FastAPI que permite recibir la información enviada desde el formulario de registro y almacenarla en la base de datos.
+
+El endpoint se diseñó para manejar diferentes escenarios mediante códigos de respuesta HTTP adecuados, tales como:
+
+201 (Created) cuando el registro del paciente se realiza correctamente.
+
+400 (Bad Request) cuando los datos enviados no cumplen con las validaciones requeridas.
+
+409 (Conflict) cuando se intenta registrar un paciente que ya existe en la base de datos.
+
+Este diseño permite una comunicación clara entre el frontend y el backend, facilitando la gestión de errores y la interacción con el sistema.
+
+Validación de datos (HU-06)
+
+Para asegurar la calidad de la información almacenada, se implementó un módulo de validación encargado de revisar que los datos ingresados por el usuario cumplan con los requisitos definidos.
+
+Entre las validaciones implementadas se incluyen:
+
+Verificación de campos obligatorios.
+
+Validación del formato de la fecha de nacimiento.
+
+Control de fechas futuras.
+
+Validación de valores permitidos para el género.
+
+Verificación de que el número de documento contenga únicamente valores numéricos.
+
+Validación del número telefónico.
+
+Este proceso de validación se ejecuta antes de almacenar la información en la base de datos, evitando registros incorrectos o incompletos.
+
+Formulario de registro de pacientes (HU-05)
+
+En el frontend se implementó un formulario que permite a los cuidadores ingresar la información del paciente de forma estructurada y sencilla. La interfaz fue diseñada priorizando la claridad y facilidad de uso, considerando que muchos cuidadores pueden no tener experiencia técnica.
+
+El formulario se conecta con el endpoint del backend para enviar los datos ingresados y recibir las respuestas correspondientes del sistema.
+
+Visualización de pacientes (HU-04)
+
+Como parte de la gestión de pacientes, se desarrolló una interfaz que permite visualizar la lista de pacientes registrados en el sistema. Esta funcionalidad facilita la consulta de la información almacenada y constituye la base para futuras funcionalidades relacionadas con el seguimiento del tratamiento de los pacientes.
+
+Pruebas del registro de pacientes (HU-07)
+
+Finalmente, se implementaron pruebas automatizadas utilizando pytest con el objetivo de verificar el correcto funcionamiento del flujo de registro de pacientes.
+
+Las pruebas realizadas cubren diferentes escenarios, incluyendo:
+
+Validaciones de datos obligatorios.
+
+Validaciones de formato de información.
+
+Detección de pacientes duplicados.
+
+Registro exitoso de pacientes.
+
+Manejo de errores en el endpoint.
+
+En total se ejecutaron 15 pruebas automatizadas, todas con resultados exitosos, lo que confirma que la funcionalidad implementada opera correctamente en los escenarios evaluados.
+
+Resultados del Sprint
+
+Durante el Sprint 4 se logró completar la implementación del flujo completo de registro de pacientes, integrando los componentes del modelo de datos, la lógica del backend, la interfaz del frontend y el módulo de pruebas.
+
+La finalización de estas historias de usuario permitió establecer una funcionalidad central del sistema MedTrack, que servirá como base para futuras características relacionadas con la administración de medicamentos y el seguimiento de pacientes.
+
+Conclusión
+
+El Sprint 4 permitió finalizar las funcionalidades relacionadas con el registro y gestión de pacientes que habían sido planificadas en el Sprint anterior. Gracias a la integración de los diferentes componentes del sistema y a la implementación de pruebas automatizadas, se logró desarrollar una solución funcional que garantiza la integridad de los datos y el correcto funcionamiento del flujo de registro.
+
+Este módulo representa un componente fundamental del sistema MedTrack, ya que permite centralizar la información de los pacientes y constituye el punto de partida para el desarrollo de futuras funcionalidades orientadas al seguimiento del tratamiento y la administración de medicamentos.
