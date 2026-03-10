@@ -67,32 +67,54 @@ La implementación de la funcionalidad de inicio de sesión durante el Sprint 2 
 La división de la historia de usuario en sub-issues permitió abordar diferentes aspectos del sistema de autenticación de forma organizada, incluyendo el diseño de la base de datos, la seguridad de las credenciales, la interfaz de usuario, el manejo de sesiones y las pruebas iniciales de funcionamiento.
 
 Este enfoque permitió desarrollar una funcionalidad de autenticación básica pero segura, que servirá como base para futuras mejoras del sistema MedTrack, tales como el control de permisos por rol, la gestión avanzada de sesiones y la integración con otras funcionalidades del sistema.
+
 ## Sprint 3
-Durante el Sprint 3 del proyecto MedTrack, el equipo tenía como objetivo avanzar en la implementación de las funcionalidades relacionadas con la gestión de pacientes, las cuales incluyen el diseño del modelo de datos, la creación de endpoints para el registro de pacientes, el desarrollo del formulario de registro, la visualización de pacientes registrados, la validación de los datos ingresados y la implementación de pruebas para garantizar el correcto funcionamiento del sistema.
 
-Las historias de usuario planificadas para este sprint fueron las siguientes:
+Planificación inicial del módulo de registro y gestión de pacientes
 
-HU-02: Diseñar el modelo de datos de pacientes para almacenar correctamente la información en la base de datos.
+Durante el Sprint 3 del proyecto MedTrack, el equipo se enfocó en comenzar el desarrollo del módulo relacionado con el registro y gestión de pacientes dentro del sistema. Este módulo es fundamental para el funcionamiento de la aplicación, ya que permite a los cuidadores almacenar y gestionar la información de los pacientes bajo su cuidado.
+
+Inicialmente, todas las funcionalidades relacionadas con el registro de pacientes se encontraban agrupadas dentro de una sola historia de usuario, lo que implicaba implementar múltiples componentes del sistema al mismo tiempo, incluyendo el diseño de la base de datos, la creación de endpoints en el backend, el desarrollo de la interfaz de registro, la validación de datos y la implementación de pruebas.
+
+Sin embargo, durante el desarrollo del sprint se identificó que esta historia de usuario abarcaba una cantidad considerable de trabajo y requería la implementación de varias funcionalidades interdependientes, lo cual hacía difícil completarla dentro del tiempo asignado al sprint.
+
+Reestructuración del trabajo
+
+Debido a esta situación, el equipo tomó la decisión de dividir la historia de usuario original en varias historias de usuario más pequeñas, cada una enfocada en un aspecto específico del sistema. Esta división permitió organizar mejor el trabajo y facilitar la asignación de tareas dentro del equipo.
+
+Las historias de usuario resultantes fueron las siguientes:
+
+HU-02: Diseñar el modelo de datos de paciente.
 
 HU-03: Implementar un endpoint para registrar pacientes en la base de datos.
 
-HU-04: Visualizar la lista de pacientes registrados para consultar su información.
+HU-04: Visualizar la lista de pacientes registrados.
 
-HU-05: Crear un formulario para registrar pacientes dentro del sistema.
+HU-05: Crear un formulario para registrar pacientes.
 
-HU-06: Implementar validaciones de los datos ingresados durante el registro.
+HU-06: Validar los datos ingresados al registrar un paciente.
 
-HU-07: Realizar pruebas del registro de pacientes para asegurar el correcto funcionamiento del sistema.
+HU-07: Realizar pruebas del registro de pacientes.
 
-Estas historias de usuario fueron priorizadas debido a que representan la funcionalidad central del sistema MedTrack, ya que permiten gestionar la información de los pacientes que serán monitoreados por los cuidadores.
+Cada una de estas historias aborda un componente específico del flujo de registro de pacientes, permitiendo desarrollar el sistema de forma más modular y organizada.
 
-Sin embargo, durante el desarrollo del sprint se identificaron limitaciones de tiempo y carga de trabajo, lo que dificultó completar todas las tareas necesarias para finalizar cada una de las historias de usuario dentro del periodo establecido. Aunque se avanzó en el diseño y desarrollo de varios componentes del sistema, no fue posible finalizar completamente ninguna de las historias de usuario planificadas para este sprint.
+Resultados del Sprint
 
-Debido a esta situación, el equipo decidió extender el alcance de trabajo hacia el Sprint 4, trasladando las historias de usuario incompletas para continuar su desarrollo y finalización en el siguiente ciclo de trabajo. Esta decisión fue tomada con el objetivo de mantener la calidad del desarrollo y evitar implementaciones incompletas o apresuradas que pudieran afectar el funcionamiento del sistema.
+Debido a que el trabajo inicialmente estaba concentrado en una sola historia de usuario de gran alcance, el tiempo disponible durante el Sprint 3 no fue suficiente para completar todas las funcionalidades necesarias para finalizarla.
 
-La extensión del trabajo al Sprint 4 permitió al equipo reorganizar las tareas pendientes, priorizar nuevamente las funcionalidades críticas del sistema y asegurar que las historias de usuario puedan completarse correctamente, incluyendo su implementación, validación y pruebas.
+Como resultado, ninguna de las historias de usuario derivadas alcanzó el estado de “Done” durante este sprint. No obstante, el equipo logró avanzar en la planificación, el análisis y la organización de las tareas necesarias para implementar el módulo de registro de pacientes.
 
-En conclusión, aunque el Sprint 3 no logró completar las historias de usuario inicialmente planificadas, permitió establecer las bases necesarias para el desarrollo de las funcionalidades relacionadas con la gestión de pacientes. Estas bases facilitaron la continuidad del trabajo en el Sprint 4, donde se retomaron las tareas pendientes con el objetivo de completar la funcionalidad de registro, validación, visualización y pruebas de pacientes dentro del sistema MedTrack.
+Decisión del equipo
+
+Con el fin de completar correctamente las funcionalidades planificadas, el equipo decidió extender el desarrollo de estas historias de usuario al Sprint 4.
+
+Esta decisión permitió reorganizar el trabajo en tareas más pequeñas y manejables, facilitando su implementación progresiva en el siguiente sprint y asegurando que cada componente del sistema pudiera desarrollarse y probarse adecuadamente.
+
+Conclusión
+
+El Sprint 3 permitió identificar la necesidad de dividir una historia de usuario demasiado amplia en varias historias más específicas, lo cual mejoró la organización del trabajo dentro del equipo. Aunque las funcionalidades relacionadas con el registro de pacientes no se completaron durante este sprint, la reestructuración del backlog permitió planificar de manera más eficiente su implementación en el Sprint 4.
+
+Esta decisión contribuyó a mantener un desarrollo más ordenado y acorde con los principios de las metodologías ágiles, favoreciendo la entrega progresiva de funcionalidades completas y verificables en los siguientes sprints.
 
 ## Sprint 4
 Implementación del módulo de registro y gestión de pacientes
