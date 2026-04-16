@@ -28,3 +28,7 @@ La arquitectura en capas facilita:
 - Frontend: Es la interfaz que utiliza el cuidador para registrar medicamentos, consultar horarios y visualizar alertas.
 - Backend: Maneja la lógica del sistema, como el cálculo de adherencia, validaciones y gestión de datos.
 - Base de datos: Guarda la información de usuarios, medicamentos y registros de tomas de manera estructurada.
+
+## Diagramas
+
+Los diagramas que presentan el funcionamiento, la arquitectura y en general, como funciona nuestro proyecto están documentados en la carpeta docs:[docs](https://github.com/puj-course/FIS_2610_3517_G1/tree/develop/docs)
