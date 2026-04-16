@@ -1,6 +1,7 @@
 Argumentar las decisiones tomadas en el diseño del flujo del trabajo ágil, como la división de tarea en Sprints y el uso de Labels y Milestones optimizan la gestión y el seguimiento del proyecto.  
 
 ## Sprint 1
+
 [justificación de diseño sprint 1 ](https://github.com/puj-course/FIS_2610_3517_G1/issues/7)
 
 ## Sprint 2
@@ -221,7 +222,7 @@ El Sprint 4 permitió finalizar las funcionalidades relacionadas con el registro
 
 Este módulo representa un componente fundamental del sistema MedTrack, ya que permite centralizar la información de los pacientes y constituye el punto de partida para el desarrollo de futuras funcionalidades orientadas al seguimiento del tratamiento y la administración de medicamentos.
 
-**Sprint 5**
+## Sprint 5
 
 Historia de Usuario: HU-08 a HU-13 – Gestión de medicamentos por paciente
 
@@ -274,7 +275,7 @@ Conclusión
 
 El Sprint 5 permitió establecer una de las funcionalidades centrales del sistema MedTrack, proporcionando una base sólida sobre la cual se construyen los módulos de recordatorios, alertas y seguimiento del tratamiento.
 
-**Sprint 6**
+## Sprint 6
 
 Historia de Usuario: HU-12 a HU-17 – Módulo de recordatorios de medicamentos
 
@@ -316,7 +317,7 @@ Conclusión
 
 El Sprint 6 permitió extender la funcionalidad del sistema hacia la gestión temporal de los tratamientos, incrementando significativamente el valor del producto para los usuarios.
 
-**Sprint 7**
+## Sprint 7
 
 Historia de Usuario: HU-20 a HU-25 – Integración frontend y backend
 
@@ -346,7 +347,7 @@ Conclusión
 
 Este sprint marcó un avance significativo en el proyecto, transformándolo en una aplicación funcional con persistencia de datos y comportamiento real.
 
-**Sprint 8**
+## Sprint 8
 
 Historia de Usuario: HU-27 a HU-29 – Mejora de arquitectura y patrones de diseño
 
@@ -373,7 +374,7 @@ Conclusión
 
 El Sprint 8 permitió fortalecer la calidad técnica del proyecto, asegurando que el sistema esté preparado para escalar y evolucionar.
 
-**Sprint 9**
+## Sprint 9
 
 Historia de Usuario: HU-30 a HU-35 – Panel de control diario
 
@@ -403,7 +404,7 @@ Conclusión
 
 Este sprint aportó una funcionalidad de alto valor que permite un seguimiento claro y eficiente del tratamiento.
 
-**Sprint 10**
+## Sprint 10
 
 Historia de Usuario: Historial de tomas y preparación para pre-sustentación
 
