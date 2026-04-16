@@ -220,3 +220,207 @@ Conclusión
 El Sprint 4 permitió finalizar las funcionalidades relacionadas con el registro y gestión de pacientes que habían sido planificadas en el Sprint anterior. Gracias a la integración de los diferentes componentes del sistema y a la implementación de pruebas automatizadas, se logró desarrollar una solución funcional que garantiza la integridad de los datos y el correcto funcionamiento del flujo de registro.
 
 Este módulo representa un componente fundamental del sistema MedTrack, ya que permite centralizar la información de los pacientes y constituye el punto de partida para el desarrollo de futuras funcionalidades orientadas al seguimiento del tratamiento y la administración de medicamentos.
+
+**Sprint 5**
+
+Historia de Usuario: HU-08 a HU-13 – Gestión de medicamentos por paciente
+
+Durante el Sprint 5 del proyecto MedTrack, el equipo se enfocó en la implementación del módulo de gestión de medicamentos por paciente, una funcionalidad fundamental que permite a los cuidadores registrar, organizar y consultar los medicamentos asociados a cada paciente, incluyendo información como dosis y horarios de administración.
+
+Las historias de usuario desarrolladas en este sprint abarcan el flujo completo de esta funcionalidad:
+
+HU-08: Diseñar el modelo de datos de medicamento.
+HU-09: Implementar endpoint de registro de medicamentos.
+HU-10: Crear formulario de registro de medicamentos.
+HU-11: Listado de medicamentos por paciente.
+HU-12: Validaciones del módulo.
+HU-13: Pruebas del módulo.
+
+Estas historias permiten construir una funcionalidad integral que servirá como base para módulos posteriores como recordatorios, alertas y seguimiento del tratamiento.
+
+Enfoque de diseño del sprint
+
+El desarrollo del módulo se realizó siguiendo una arquitectura modular, separando responsabilidades entre backend, frontend y pruebas. Esto permite mejorar la mantenibilidad del sistema y facilita la incorporación de nuevas funcionalidades en el futuro.
+
+Modelo de datos de medicamentos (HU-08)
+
+Se diseñó una estructura de base de datos que permite almacenar la información relevante de cada medicamento, incluyendo nombre, dosis, frecuencia y horario. Además, se estableció una relación directa con el paciente para asegurar la correcta asociación de los tratamientos.
+
+Endpoint de registro de medicamentos (HU-09)
+
+Se implementó un endpoint que permite registrar medicamentos en la base de datos, manejando distintos escenarios mediante códigos HTTP adecuados para garantizar una comunicación clara con el frontend.
+
+Formulario de registro (HU-10)
+
+Se desarrolló un formulario en el frontend que permite a los cuidadores ingresar la información de los medicamentos de manera estructurada, priorizando la usabilidad y claridad en la interfaz.
+
+Listado de medicamentos (HU-11)
+
+Se implementó una vista que permite consultar los medicamentos registrados por paciente, facilitando la visualización y gestión de la información.
+
+Validaciones (HU-12)
+
+Se incorporaron validaciones tanto en frontend como en backend para asegurar la calidad de los datos, evitando registros incompletos o incorrectos.
+
+Pruebas del módulo (HU-13)
+
+Se desarrollaron pruebas automatizadas para validar el correcto funcionamiento del registro, consulta y validación de medicamentos.
+
+Resultados del Sprint
+
+Durante este sprint se logró implementar el flujo completo de gestión de medicamentos por paciente, integrando correctamente los componentes del sistema y asegurando su funcionamiento mediante pruebas.
+
+Conclusión
+
+El Sprint 5 permitió establecer una de las funcionalidades centrales del sistema MedTrack, proporcionando una base sólida sobre la cual se construyen los módulos de recordatorios, alertas y seguimiento del tratamiento.
+
+**Sprint 6**
+
+Historia de Usuario: HU-12 a HU-17 – Módulo de recordatorios de medicamentos
+
+Durante el Sprint 6, el equipo se enfocó en la implementación del módulo de recordatorios de medicamentos, el cual complementa directamente la funcionalidad desarrollada en el sprint anterior.
+
+Las historias de usuario trabajadas fueron:
+
+HU-12: Modelo de datos del recordatorio.
+HU-13: Endpoint para crear recordatorio.
+HU-14: Endpoint para consultar recordatorios.
+HU-15: Formulario para programar recordatorio.
+HU-16: Listado de recordatorios activos.
+HU-17: Pruebas funcionales del módulo.
+Enfoque de diseño del sprint
+
+Este sprint se planteó como una extensión del módulo de medicamentos, manteniendo coherencia en la arquitectura y reutilizando componentes previamente desarrollados.
+
+Modelo de datos y endpoints
+
+Se diseñó un modelo de datos que permite asociar recordatorios a medicamentos y pacientes, junto con endpoints para su creación y consulta.
+
+Interfaz de usuario
+
+Se implementó un formulario para programar recordatorios y una vista que permite visualizar los recordatorios activos, facilitando la interacción del usuario.
+
+Pruebas del módulo (HU-17)
+
+Se desarrollaron pruebas funcionales para validar la correcta creación y consulta de recordatorios, asegurando su integración con el sistema existente.
+
+Planificación y estimación
+
+Se utilizó la técnica de Scrum Poker para estimar la complejidad de las historias de usuario, lo que permitió una mejor organización del trabajo y distribución de tareas.
+
+Resultados del Sprint
+
+Se logró implementar un sistema funcional de recordatorios, completamente integrado con el módulo de medicamentos.
+
+Conclusión
+
+El Sprint 6 permitió extender la funcionalidad del sistema hacia la gestión temporal de los tratamientos, incrementando significativamente el valor del producto para los usuarios.
+
+**Sprint 7**
+
+Historia de Usuario: HU-20 a HU-25 – Integración frontend y backend
+
+Durante el Sprint 7, el equipo se enfocó en la integración del frontend con el backend, con el objetivo de que el sistema funcione con datos reales almacenados en la base de datos.
+
+Las historias de usuario desarrolladas fueron:
+
+HU-20: Conectar login con endpoint.
+HU-21: Conectar registro de pacientes.
+HU-22: Conectar dashboard.
+HU-23: Conectar registro de medicamentos.
+HU-24: Conectar vista de medicamentos.
+HU-25: Conectar lista de recordatorios.
+Enfoque del sprint
+
+El objetivo principal fue establecer la comunicación entre las interfaces de usuario y los servicios del backend mediante el consumo de APIs.
+
+Integración de funcionalidades
+
+Cada vista del frontend fue conectada a su respectivo endpoint, asegurando que las operaciones realizadas por el usuario se reflejen correctamente en la base de datos.
+
+Resultados del Sprint
+
+El sistema dejó de depender de datos simulados y comenzó a operar con datos reales, logrando una integración completa entre frontend y backend.
+
+Conclusión
+
+Este sprint marcó un avance significativo en el proyecto, transformándolo en una aplicación funcional con persistencia de datos y comportamiento real.
+
+**Sprint 8**
+
+Historia de Usuario: HU-27 a HU-29 – Mejora de arquitectura y patrones de diseño
+
+Durante el Sprint 8, el equipo se enfocó en mejorar la arquitectura del sistema e implementar patrones de diseño.
+
+Las historias de usuario trabajadas fueron:
+
+HU-27: Gestión de alertas de medicamentos.
+HU-28: Creación estandarizada de pacientes.
+HU-29: Punto centralizado de acceso a servicios.
+Enfoque de diseño del sprint
+
+Cada historia fue diseñada para implementar al menos un patrón de diseño, con el objetivo de mejorar la organización del sistema.
+
+Implementaciones clave
+
+Se desarrolló un sistema de alertas para detectar inconsistencias en la administración de medicamentos, se centralizó la creación de objetos de pacientes y se implementó un punto único de acceso a los servicios del backend.
+
+Resultados del Sprint
+
+Se logró mejorar la estructura del sistema, reduciendo el acoplamiento y facilitando la mantenibilidad.
+
+Conclusión
+
+El Sprint 8 permitió fortalecer la calidad técnica del proyecto, asegurando que el sistema esté preparado para escalar y evolucionar.
+
+**Sprint 9**
+
+Historia de Usuario: HU-30 a HU-35 – Panel de control diario
+
+Durante el Sprint 9, el equipo se enfocó en la implementación de un panel de control diario para la gestión de medicamentos.
+
+Las historias de usuario fueron:
+
+HU-30: Resumen diario de medicamentos.
+HU-31: Marcar medicamento como tomado.
+HU-32: Visualización de estados.
+HU-33: Endpoint de tomas del día.
+HU-34: Alertas por retraso.
+HU-35: Historial de tomas.
+Enfoque del sprint
+
+Se buscó centralizar la información del día en una sola vista que facilite la toma de decisiones del cuidador.
+
+Funcionalidades implementadas
+
+Se desarrolló un sistema que permite visualizar el estado de los medicamentos, registrar su toma y generar alertas en caso de retrasos.
+
+Resultados del Sprint
+
+Se logró implementar una vista integral que mejora significativamente la experiencia del usuario.
+
+Conclusión
+
+Este sprint aportó una funcionalidad de alto valor que permite un seguimiento claro y eficiente del tratamiento.
+
+**Sprint 10**
+
+Historia de Usuario: Historial de tomas y preparación para pre-sustentación
+
+Durante el Sprint 10, el equipo enfocó sus esfuerzos en preparar el sistema para la pre-sustentación del proyecto.
+
+Enfoque del sprint
+
+Se priorizaron funcionalidades clave relacionadas con el historial de tomas de medicamentos, junto con requerimientos no funcionales necesarios para la presentación.
+
+Requerimientos no funcionales
+
+Se trabajó en integración continua, despliegue, documentación y mejoras de visualización.
+
+Resultados del Sprint
+
+Se logró consolidar el sistema tanto a nivel funcional como técnico, asegurando su correcto funcionamiento para la presentación.
+
+Conclusión
+
+El Sprint 10 permitió preparar el proyecto de manera integral para su evaluación, garantizando una presentación sólida y completa del sistema MedTrack.
