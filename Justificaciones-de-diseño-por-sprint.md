@@ -425,3 +425,81 @@ Se logró consolidar el sistema tanto a nivel funcional como técnico, asegurand
 Conclusión
 
 El Sprint 10 permitió preparar el proyecto de manera integral para su evaluación, garantizando una presentación sólida y completa del sistema MedTrack.
+
+## Sprint 11
+
+El objetivo principal de este sprint fue mejorar la visualización y análisis del tratamiento de los pacientes mediante la implementación de un módulo de resumen clínico centralizado. Para ello, se desarrollaron funcionalidades orientadas a mostrar información relevante de forma clara, rápida y organizada para el cuidador.
+
+Durante el Sprint Planning se identificó la necesidad de consolidar los datos de medicamentos, historial de tomas y métricas de cumplimiento en una única vista, permitiendo al usuario comprender el estado general del tratamiento sin navegar entre múltiples pantallas.
+
+La HU-38 se enfocó en la construcción de una tarjeta resumen del paciente, mostrando medicamentos activos e información esencial del tratamiento. Esta funcionalidad buscó mejorar la accesibilidad y rapidez de consulta para el cuidador.
+
+La HU-39 estuvo orientada al cálculo del porcentaje de cumplimiento del tratamiento, permitiendo medir qué tan correctamente se están administrando los medicamentos. Para esto se implementó lógica de procesamiento sobre el historial de tomas registradas.
+
+La HU-40 permitió incorporar alertas visuales relacionadas con tomas atrasadas u omitidas, facilitando la identificación de posibles riesgos en el tratamiento y apoyando la toma de decisiones del cuidador.
+
+La HU-41 se centró en la implementación de un endpoint especializado para retornar el resumen completo del paciente, integrando métricas, historial y medicamentos en una sola respuesta estructurada para el frontend.
+
+La HU-42 permitió construir el objeto resumen de forma centralizada desde la capa de servicios, garantizando consistencia en los datos mostrados y desacoplando la lógica de negocio de los endpoints.
+
+Finalmente, la HU-43 buscó mejorar la navegación del sistema permitiendo acceder directamente al resumen detallado desde la lista de pacientes, reduciendo pasos innecesarios y mejorando la experiencia de usuario.
+
+Con la implementación de estas historias de usuario se logró fortalecer el módulo de seguimiento clínico del sistema, proporcionando información más clara, métricas de cumplimiento y alertas visuales que facilitan el monitoreo del tratamiento por parte del cuidador.
+
+## Sprint 12
+
+El objetivo principal de este sprint fue realizar la migración progresiva de los módulos principales del sistema hacia MongoDB Atlas, permitiendo centralizar la información en una base de datos compartida en la nube y garantizar persistencia multiusuario.
+
+Durante el Sprint Planning se identificó que el uso de SQLite limitaba la sincronización de información entre integrantes y dispositivos, dificultando las pruebas colaborativas y el acceso concurrente a los datos del sistema. Por esta razón, se definió como prioridad la migración de los módulos principales a MongoDB.
+
+La HU-44 estuvo orientada a migrar el módulo de autenticación, permitiendo que los usuarios registrados fueran almacenados en una base de datos compartida y accesible desde cualquier entorno de ejecución. Esto permitió mantener consistencia en los datos de autenticación entre todos los integrantes del equipo.
+
+La HU-45 se enfocó en la migración del módulo de pacientes hacia MongoDB y en la asociación de cada paciente con el cuidador que lo registró. Esta decisión permitió mejorar la organización de los datos y restringir el acceso únicamente a los pacientes relacionados con cada usuario autenticado.
+
+La HU-46 permitió trasladar el módulo de medicamentos hacia MongoDB, garantizando persistencia centralizada y consulta de medicamentos desde diferentes computadores o entornos de trabajo.
+
+La HU-47 estuvo orientada a migrar los recordatorios hacia MongoDB, permitiendo mantener sincronización de horarios y configuraciones de recordatorios en tiempo real.
+
+La HU-48 correspondió a la migración del módulo de tomas, permitiendo almacenar y consultar registros de administración de medicamentos directamente desde la base de datos.
+
+Finalmente, la HU-49 permitió centralizar el historial de tomas en MongoDB Atlas, facilitando la consulta del cumplimiento del tratamiento desde cualquier dispositivo y garantizando persistencia continua de la información histórica.
+
+Con la ejecución de estas historias de usuario se logró consolidar una arquitectura basada en MongoDB Atlas, mejorando la escalabilidad, sincronización y disponibilidad de los datos del sistema, además de preparar la aplicación para futuras funcionalidades multiusuario y despliegues.
+
+# Sprint 13
+
+El objetivo principal de este sprint fue consolidar la modernización tecnológica del proyecto mediante la integración completa del frontend React/Vite con el backend FastAPI, además de fortalecer el proceso de calidad y automatización del sistema.
+
+Durante el Sprint Planning se identificó la necesidad de reemplazar las interfaces iniciales estáticas por una arquitectura frontend moderna que permitiera una navegación más fluida, organizada y escalable. Asimismo, se priorizó la estabilización del sistema mediante pruebas automatizadas y pipelines CI/CD.
+
+La HU-50 estuvo orientada a implementar una interfaz web moderna utilizando React/Vite, buscando mejorar la experiencia de usuario, la navegación entre módulos y la organización visual de la aplicación.
+
+La HU-51 permitió configurar completamente el frontend React/Vite y garantizar su comunicación funcional con el backend FastAPI, habilitando la navegación desde navegador y la interacción dinámica con los endpoints del sistema.
+
+La HU-52 se enfocó en la reorganización de componentes y rutas del frontend, permitiendo estructurar las vistas de pacientes, medicamentos, tomas y recordatorios de manera modular y reutilizable para facilitar el mantenimiento futuro de la aplicación.
+
+La HU-53 estuvo orientada a corregir, adaptar y automatizar las pruebas unitarias y funcionales del sistema tras la migración hacia MongoDB y la integración del nuevo frontend. Además, se implementaron pipelines CI/CD y notificaciones automáticas mediante Telegram para monitorear continuamente el estado del proyecto.
+
+La HU-54 correspondió a la integración del entorno Docker con frontend y backend, permitiendo ejecutar toda la aplicación mediante contenedores y garantizando compatibilidad entre entornos de desarrollo y despliegue.
+
+Finalmente, la HU-55 permitió establecer la comunicación completa entre React y FastAPI, asegurando que funcionalidades como login, pacientes, medicamentos y tomas funcionaran correctamente tanto en ejecución local como dentro de Docker.
+
+Con la ejecución de estas historias de usuario se logró consolidar una arquitectura moderna basada en React, FastAPI y MongoDB, además de fortalecer la automatización, integración continua y estabilidad general del sistema.
+
+# Sprint 14
+
+El objetivo principal de este sprint fue finalizar los procesos de calidad, despliegue, documentación y monitoreo del proyecto, preparando la versión final de MedTrack para su entrega académica y ejecución estable en diferentes entornos.
+
+Durante el Sprint Planning se identificó la necesidad de fortalecer la evidencia técnica del proyecto mediante métricas de calidad, automatización de despliegue, documentación estructurada y mecanismos de notificación para mejorar el monitoreo del tratamiento.
+
+La HU-56 estuvo orientada a implementar y documentar métricas de calidad utilizando SonarQube Cloud y métricas internas del proyecto, permitiendo evidenciar aspectos relacionados con mantenibilidad, confiabilidad, seguridad y calidad técnica del backend.
+
+La HU-57 se enfocó en la implementación de alertas automáticas mediante servicios de mensajería para notificar al cuidador cuando una toma de medicamento no fuera registrada dentro del tiempo esperado. Esta funcionalidad buscó mejorar la capacidad de reacción ante posibles olvidos o incumplimientos del tratamiento.
+
+La HU-58 permitió actualizar la configuración de despliegue utilizando Docker y Docker Compose, garantizando que la versión final del sistema pudiera ejecutarse de manera consistente y reproducible en diferentes entornos de desarrollo y ejecución.
+
+La HU-59 estuvo orientada al seguimiento y documentación del proceso ágil del proyecto, recopilando métricas relacionadas con commits, issues, milestones y participación colaborativa del equipo, con el objetivo de evidenciar la aplicación de Scrum y la trazabilidad técnica del desarrollo.
+
+Finalmente, la HU-60 permitió actualizar y reorganizar la documentación del proyecto tanto en el README como en la Wiki de GitHub, consolidando información relacionada con arquitectura, tecnologías, despliegue, testing, automatización y estructura general del sistema.
+
+Con la ejecución de estas historias de usuario se logró consolidar la etapa final del proyecto, fortaleciendo la calidad técnica, la documentación, la automatización y la preparación del sistema para su entrega final.
