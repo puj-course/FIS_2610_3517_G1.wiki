@@ -1,34 +1,229 @@
-# Arquitectura y Diseño
+# 🏗️ Arquitectura del Sistema
 
-## Estilo arquitectónico
+## 📌 Visión general
 
-Se propone una arquitectura en capas:
+La arquitectura de MedTrack fue diseñada bajo un enfoque cliente-servidor, separando claramente las responsabilidades del frontend, backend y base de datos.
 
-- Capa de presentación (Frontend)
-- Capa de lógica de negocio (Backend)
-- Capa de persistencia (Base de datos)
+Esta organización permite mantener una estructura modular, escalable y mantenible, facilitando futuras extensiones y mejoras del sistema.
 
-La idea es utilizar un modelo Cliente–Servidor, donde el frontend actúa como cliente y el backend como servidor encargado de procesar la lógica y gestionar los datos.
+---
 
-## Justificación
+# 🧱 Arquitectura general
 
-La arquitectura en capas facilita:
+```text
+Frontend React/Vite
+        │
+        ▼
+Backend FastAPI
+        │
+        ▼
+MongoDB Atlas
+```
 
-- Separación de responsabilidades.
-- Escalabilidad.
-- Mantenimiento del sistema.
-- Pruebas unitarias.
+---
 
-## Patrones de diseño
+# ⚙️ Componentes principales
 
-- MVC (Modelo-Vista-Controlador)
+## 🎨 Frontend
 
-## Separación de capas
+El frontend fue desarrollado utilizando React y Vite.
 
-- Frontend: Es la interfaz que utiliza el cuidador para registrar medicamentos, consultar horarios y visualizar alertas.
-- Backend: Maneja la lógica del sistema, como el cálculo de adherencia, validaciones y gestión de datos.
-- Base de datos: Guarda la información de usuarios, medicamentos y registros de tomas de manera estructurada.
+Se encarga de:
 
-## Diagramas
+- Interacción con el usuario
+- Formularios
+- Visualización de información
+- Gestión de navegación
+- Consumo de endpoints REST
 
-Los diagramas que presentan el funcionamiento, la arquitectura y en general, como funciona nuestro proyecto están documentados en la carpeta docs:[docs](https://github.com/puj-course/FIS_2610_3517_G1/tree/develop/docs)
+### Tecnologías utilizadas
+
+- React
+- JavaScript
+- JSX
+- CSS
+- Vite
+
+---
+
+## 🧠 Backend
+
+El backend fue desarrollado utilizando FastAPI bajo una arquitectura modular.
+
+Se encarga de:
+
+- Procesamiento de lógica de negocio
+- Validaciones
+- Gestión de autenticación
+- Control de medicamentos
+- Historial de tomas
+- Alertas
+- Exposición de endpoints REST
+
+### Tecnologías utilizadas
+
+- FastAPI
+- Python 3.11
+- JWT / PyJWT
+- Pytest
+
+---
+
+## 🗄️ Base de datos
+
+El sistema utiliza MongoDB como base de datos NoSQL.
+
+Las principales colecciones implementadas son:
+
+- usuarios
+- pacientes
+- medicamentos
+- recordatorios
+- tomas_medicamento
+
+MongoDB permitió mayor flexibilidad estructural y facilitó la evolución del sistema.
+
+---
+
+# 🔐 Seguridad y autenticación
+
+La autenticación se implementó mediante JWT (JSON Web Tokens).
+
+El middleware de autenticación valida:
+
+- Existencia del token
+- Firma del token
+- Expiración
+- Roles de usuario
+
+### Flujo de autenticación
+
+```text
+Usuario inicia sesión
+        │
+        ▼
+Backend valida credenciales
+        │
+        ▼
+Generación JWT
+        │
+        ▼
+Frontend almacena token
+        │
+        ▼
+Requests autenticadas usando Bearer Token
+```
+
+---
+
+# 🧩 Arquitectura modular backend
+
+El backend fue organizado por responsabilidades:
+
+```text
+backend/
+├── alertas/
+├── commands/
+├── decorators/
+├── factories/
+├── middleware/
+├── routes/
+├── services/
+├── states/
+├── auth.py
+├── database.py
+├── historial_toma.py
+├── main.py
+├── models.py
+├── scheduler.py
+├── toma_repository.py
+└── validaciones.py
+```
+
+---
+
+# 🧠 Organización por capas
+
+## 🔹 Routes
+Definen endpoints HTTP y manejo de requests/responses.
+
+## 🔹 Services
+Contienen la lógica de negocio principal.
+
+## 🔹 Validaciones
+Gestionan reglas de validación y consistencia de datos.
+
+## 🔹 Middleware
+Controlan autenticación y seguridad.
+
+## 🔹 Factories
+Centralizan creación de entidades complejas.
+
+## 🔹 Decorators
+Permiten extender funcionalidades dinámicamente.
+
+## 🔹 States
+Gestionan estados de medicamentos y tomas.
+
+## 🔹 Commands
+Encapsulan operaciones ejecutables.
+
+---
+
+# 🐳 Contenerización con Docker
+
+El sistema fue preparado para ejecutarse mediante contenedores Docker.
+
+Se implementaron:
+
+- Dockerfile backend
+- Dockerfile frontend
+- docker-compose.yml
+
+Esto permite:
+
+- Entornos reproducibles
+- Despliegue simplificado
+- Aislamiento de dependencias
+- Portabilidad del sistema
+
+---
+
+# 🔄 Integración continua CI/CD
+
+MedTrack implementa automatización mediante GitHub Actions.
+
+El pipeline realiza automáticamente:
+
+1. Instalación de dependencias
+2. Ejecución de pruebas
+3. Generación de reportes
+4. Validación del proyecto
+5. Notificaciones automáticas vía Telegram
+
+---
+
+# 📈 Ventajas de la arquitectura implementada
+
+- Separación clara de responsabilidades
+- Mayor mantenibilidad
+- Escalabilidad futura
+- Modularidad
+- Seguridad centralizada
+- Automatización del proceso de calidad
+- Facilidad de despliegue
+- Integración continua automatizada
+
+---
+
+# 🚀 Evolución arquitectónica
+
+Durante el desarrollo, la arquitectura evolucionó desde una estructura monolítica básica basada en SQLite hacia una arquitectura modular moderna utilizando:
+
+- MongoDB 
+- Middleware JWT
+- Docker
+- React
+- GitHub Actions
+- Automatización CI/CD
+- Integraciones externas
