@@ -2,7 +2,7 @@
 
 Bienvenido a la documentación oficial del proyecto **MedTrack**, desarrollado en la asignatura **Fundamentos de Ingeniería de Software**.
 
-MedTrack es una solución orientada al seguimiento y control de medicamentos enfocada especialmente en cuidadores novatos, permitiendo gestionar pacientes, medicamentos, recordatorios, historial de tomas y métricas de cumplimiento mediante una arquitectura moderna basada en FastAPI, React y MongoDB Atlas.
+MedTrack es una solución orientada al seguimiento y control de medicamentos enfocada especialmente en cuidadores novatos, permitiendo gestionar pacientes, medicamentos, recordatorios, historial de tomas y métricas de cumplimiento mediante una arquitectura moderna basada en FastAPI, React y MongoDB.
 
 ---
 
@@ -21,9 +21,9 @@ El objetivo principal de MedTrack es reducir errores en la administración de me
 
 # 🛠️ Tecnologías utilizadas
 
-- Frontend: React, JavaScript, Vite
+- Frontend: React, JavaScript
 - Backend: FastAPI, Python 3.11
-- Base de datos: MongoDB Atlas
+- Base de datos: MongoDB 
 - Testing: Pytest, FastAPI TestClient
 - DevOps: Docker, Docker Compose
 - Automatización: GitHub Actions
@@ -38,13 +38,13 @@ El objetivo principal de MedTrack es reducir errores en la administración de me
 La arquitectura de MedTrack está basada en una separación cliente-servidor:
 
 ```text
-Frontend React/Vite
+Frontend React
         │
         ▼
 Backend FastAPI
         │
         ▼
-MongoDB Atlas
+MongoDB 
 ```
 
 El sistema utiliza autenticación JWT para proteger endpoints y GitHub Actions para automatizar pruebas y procesos de integración continua.
@@ -107,7 +107,7 @@ MedTrack/
 ## ⚙️ Componentes y Tecnologías
 - Backend FastAPI
 - Frontend React
-- MongoDB Atlas
+- MongoDB 
 - Middleware JWT
 - Docker y despliegue
 
