@@ -91,11 +91,11 @@ backend/
 
 ## 4.3 Base de Datos
 
-El sistema utiliza **MongoDB Atlas** como base de datos principal para almacenar la información de usuarios, pacientes, medicamentos, recordatorios y tomas.
+El sistema utiliza **MongoDB** como base de datos principal para almacenar la información de usuarios, pacientes, medicamentos, recordatorios y tomas.
 
 ### Tecnología utilizada
 
-- MongoDB Atlas
+- MongoDB 
 
 ### Colecciones principales
 
